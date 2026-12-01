@@ -11,14 +11,16 @@ second).
 
 ## Download
 
-**[Release v1.0](https://github.com/GritRArm/CBVR/releases/tag/v1.0)**: one file, `CBVR_v1.0.7z` (397 MB).
+**[Release v1.0](https://github.com/GritRArm/CBVR/releases/tag/v1.0)**: one file, `CBVR_v1.0.7z` (437 MB, 436,745,137 bytes).
 
-SHA-256: `0b69d03c5035621f06975302ca080025553bb536b9d7a7fbb3202edab67ae286`
+SHA-256: `b8e2908a74fd226c5d1397a393a2de983d55a4ca43106e89ef1c9fd6554c251a`
 
 1. Extract it to a short path (`C:\CBVR` or `~/CBVR`): Windows 11 *Extract All*, Windows 10 with
    [7-Zip](https://www.7-zip.org), Linux `7z x CBVR_v1.0.7z`.
 2. Run `selftest.bat` (Windows) or `./selftest.sh` (Linux) inside `CBVR_project`; it ends with `ALL GOOD`.
-3. `README.md` inside the package is the full guide (command line, web service, text search).
+3. Read the manuals in `CBVR_project/docs/manuals/` (PDF): start with the Installation Guide `CBVR-INS.pdf`; the
+   Administrator Manual `CBVR-ADM.pdf` and the User Manual `CBVR-USR.pdf` cover daily use. `README.md` inside the
+   package is the short technical guide.
 
 Linux: x86-64 with glibc 2.28 or newer (tested offline on Ubuntu 20.04, Debian 12 and AlmaLinux 8).
 Windows: 64-bit (the Visual C++ runtime DLLs are included).
