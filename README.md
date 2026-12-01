@@ -1,0 +1,37 @@
+# CBVR - content-based video retrieval
+
+Find **where a picture or a video clip appears** in a video library, even after edits such as cropping,
+re-compression, colour changes, mirroring, logos or picture-in-picture. The same index also answers **text
+descriptions** ("two people walking on a beach at sunset").
+
+CBVR is an offline, self-contained package for Windows and Linux (x64). It runs on the CPU, includes its own Python,
+libraries and models, and needs no internet connection: a command-line tool and a web service for a whole network
+(accounts with admin approval, groups and folders, upload, picture / clip / text search, playback at the matched
+second).
+
+## Download
+
+**[Release v1.0](https://github.com/GritRArm/CBVR/releases/tag/v1.0)**: one file, `CBVR_v1.0.7z` (397 MB).
+
+SHA-256: `0b69d03c5035621f06975302ca080025553bb536b9d7a7fbb3202edab67ae286`
+
+1. Extract it to a short path (`C:\CBVR` or `~/CBVR`): Windows 11 *Extract All*, Windows 10 with
+   [7-Zip](https://www.7-zip.org), Linux `7z x CBVR_v1.0.7z`.
+2. Run `selftest.bat` (Windows) or `./selftest.sh` (Linux) inside `CBVR_project`; it ends with `ALL GOOD`.
+3. `README.md` inside the package is the full guide (command line, web service, text search).
+
+Linux: x86-64 with glibc 2.28 or newer (tested offline on Ubuntu 20.04, Debian 12 and AlmaLinux 8).
+Windows: 64-bit (the Visual C++ runtime DLLs are included).
+
+## Paper
+
+*One Index for Search by Example and by Description: Self-Supervised Embeddings, a Learned Text Bridge and
+Compressed Graph Search for Content-Based Video Retrieval*, Matthew Sliger (NSI) and Jacob Yi (GSU).
+The PDF, a Word version and slides are inside the package (`CBVR_project/paper/`).
+
+## Source code
+
+This repository holds the public releases only; the source code is maintained privately.
+
+Third-party components in the package keep their own licences (DINOv2: Apache-2.0; TransNetV2; TinyCLIP; Python and
+its libraries); the Blender open movies used in the experiments are CC-BY, © Blender Foundation.
