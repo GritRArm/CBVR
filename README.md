@@ -11,9 +11,9 @@ second).
 
 ## Download
 
-**[Release v1.0](https://github.com/GritRArm/CBVR/releases/tag/v1.0)**: one file, `CBVR_v1.0.7z` (481 MB, 480,886,232 bytes).
+**[Release v1.0](https://github.com/GritRArm/CBVR/releases/tag/v1.0)**: one file, `CBVR_v1.0.7z` (496 MB, 495,722,522 bytes).
 
-SHA-256: `1036cf745367a89b4dd0fc5eb85b69af87db8cdcf1cd63b9bc12e9c5d486bc0d`
+SHA-256: `6573d8cf0615df2e962472eb5e0f5e50ee782b821803177e1b60517757bbb327`
 
 1. Extract it to a short path (`C:\CBVR` or `~/CBVR`): Windows 11 *Extract All*, Windows 10 with
    [7-Zip](https://www.7-zip.org), Linux `7z x CBVR_v1.0.7z`.
