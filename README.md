@@ -11,19 +11,21 @@ second).
 
 ## Download
 
-**[Release v1.0](https://github.com/GritRArm/CBVR/releases/tag/v1.0)**: one file, `CBVR_v1.0.7z` (496 MB, 495,722,522 bytes).
+**[Release v1.0](https://github.com/GritRArm/CBVR/releases/tag/v1.0)**: one file, `CBVR_v1.0.7z` (546 MB, 545,967,226 bytes).
 
-SHA-256: `6573d8cf0615df2e962472eb5e0f5e50ee782b821803177e1b60517757bbb327`
+SHA-256: `e8b2bc0516728937fad1c763e51908d0ceabbf3cdb189bb8bc884cf20b99797d`
 
 1. Extract it to a short path (`C:\CBVR` or `~/CBVR`): Windows 11 *Extract All*, Windows 10 with
    [7-Zip](https://www.7-zip.org), Linux `7z x CBVR_v1.0.7z`.
 2. Run `selftest.bat` (Windows) or `./selftest.sh` (Linux) inside `CBVR_project`; it ends with `ALL GOOD`.
 3. Read the manuals in `CBVR_project/docs/manuals/` (PDF, and Word to edit): start with the Installation Guide `CBVR-INS.pdf`; the
    Administrator Manual `CBVR-ADM.pdf` and the User Manual `CBVR-USR.pdf` cover daily use. `README.md` inside the
-   package is the short technical guide.
+   package is the short technical guide. The archive also holds two separate projects that CBVR does not need:
+   `speech_android_kit_shared.7z` (an Android speech kit) and `SpellCheck-v1.0.0.zip` (release v1.0.0 of
+   [SpellCheck](https://github.com/GritRArm/SpellCheck)).
 
 Linux: x86-64 with glibc 2.28 or newer (tested offline on Ubuntu 20.04, Debian 12 and AlmaLinux 8).
-Windows: 64-bit (the Visual C++ runtime DLLs are included).
+Windows: 64-bit (the Visual C++ runtime DLLs are included; tested on a Windows PC by the owner).
 
 ## Paper
 
